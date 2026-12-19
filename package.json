@@ -1,0 +1,17 @@
+{
+  "name": "fitndex",
+  "version": "0.1.0",
+  "description": "Bar velocity from a phone video: each rep's mean velocity, bar travel and time, from the FITNDEX API. A command-line tool and a Claude Code connector.",
+  "keywords": ["velocity", "vbt", "velocity-based-training", "barbell", "powerlifting", "squat", "bench", "deadlift", "mcp", "claude"],
+  "homepage": "https://api.fitndex.com/docs",
+  "repository": { "type": "git", "url": "git+https://github.com/fitndex/fitndex.git" },
+  "bugs": { "url": "https://github.com/fitndex/fitndex/issues" },
+  "license": "MIT",
+  "author": "FITNDEX LLC",
+  "type": "module",
+  "bin": { "fitndex": "bin/fitndex.mjs" },
+  "exports": { ".": "./lib/client.mjs" },
+  "files": ["bin/", "lib/", "examples/", "README.md", "LICENSE"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/*.test.mjs" }
+}
