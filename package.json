@@ -1,6 +1,6 @@
 {
   "name": "fitndex",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Bar velocity from a phone video: each rep's mean velocity, bar travel and time, from the FITNDEX API. A command-line tool and a Claude Code connector.",
   "keywords": ["velocity", "vbt", "velocity-based-training", "barbell", "powerlifting", "squat", "bench", "deadlift", "mcp", "claude"],
   "homepage": "https://api.fitndex.com/docs",
