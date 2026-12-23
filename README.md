@@ -137,7 +137,7 @@ curl -X POST https://api.fitndex.com/v1/sets \
 `GET /v1/sets/{id}`
 
 Ask every two seconds until `status` is `done` or `failed`. It goes `queued`, then `running`. The processing time is
-10 to 25 seconds for most sets, up to about a minute for 60 seconds of 4K, and longer when there is a line.
+20 to 40 seconds for most sets, and longer for a long 4K video or when there is a line.
 
 ```
 {
@@ -159,6 +159,10 @@ Ask every two seconds until `status` is `done` or `failed`. It goes `queued`, th
 | `travel_m` | How far the bar went up, in metres |
 | `time_s` | How long the way up took, in seconds |
 | `plate_mm` | `null` for the default. The height you sent, when you measured one |
+
+On a deadlift, `travel_m` is how far the plates rise. `time_s` starts when the bar first moves, as the slack comes out, and
+`mean_m_s` also counts how far the bar bends before the plates leave the floor. So `travel_m` divided by `time_s` can come
+out a little below `mean_m_s`.
 
 A rep that couldn't be measured has `null` in its fields. A set with `lift_check` is asking which lift it was: see step 4.
 
